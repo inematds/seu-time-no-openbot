@@ -35,7 +35,17 @@ de WhatsApp separado) e o que muda na minha segurança. Depois me diga, em até 
 onde eu começaria. Não instale nada, não rode docker e não mude nada antes do meu sim.
 ```
 
+## Quanto custa
+
+O guia e o kit são grátis, e o OpenBot é grátis para uso pessoal. Você usa a assinatura de IA que já tem ou os modelos grátis do OpenCode. Servidor alugado é opcional e pago por mês. Uso comercial pede licença paga. Confira os preços nos sites oficiais. Só há cobrança por uso com chave de API paga.
+
+- **🧠 IA:** Os quatro agentes respondem, anotam e resumem gastos, planejam o dia e revisam textos. Cada conversa e cada rotina ligada gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Montar o pacote do time, conferir o kit, subir o OpenBot e fazer o backup. Nada disso gasta IA.
+- **🔌 Serviço externo:** Chave de API paga é opcional e pode cobrar por uso. O WhatsApp também é opcional e pede um chip separado.
+
 ## O que vem no kit
+
+Este kit serve para você montar no OpenBot um time de quatro agentes de IA em português, com instalação protegida, backup e um checklist do que ajustar antes de confiar neles.
 
 | Parte | O que faz | Status |
 |---|---|---|

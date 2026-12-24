@@ -36,7 +36,17 @@ separado) y qué cambia en mi seguridad. Después dime por dónde empezaría, en
 No instales nada, no ejecutes docker ni cambies nada antes de que te dé el visto bueno.
 ```
 
+## Cuánto cuesta
+
+La guía y el kit son gratis, y OpenBot es gratis para uso personal. Usas la suscripción de IA que ya tienes o los modelos gratis de OpenCode. El servidor alquilado es opcional y se paga por mes. El uso comercial requiere licencia de pago. Revisa los precios en los sitios oficiales. Solo hay cobro por uso con una clave de API de pago.
+
+- **🧠 IA:** Los cuatro agentes responden, anotan y resumen gastos, planifican el día y revisan textos. Cada conversación y cada rutina activada gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** Armar el paquete del equipo, verificar el kit, levantar OpenBot y hacer el respaldo. Nada de esto gasta IA.
+- **🔌 Servicio externo:** La clave de API de pago es opcional y puede cobrar por uso. WhatsApp también es opcional y requiere un chip aparte.
+
 ## Qué incluye el kit
+
+Este kit te ayuda a armar en OpenBot un equipo de cuatro agentes de IA en portugués, con instalación protegida, respaldo y una lista de lo que debes ajustar antes de confiar en ellos.
 
 Las skills y los agentes del kit están escritos en portugués; pídele a tu agente que responda en tu idioma.
 

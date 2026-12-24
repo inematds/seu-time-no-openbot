@@ -117,7 +117,7 @@
   .videobox{border:1px dashed var(--line);border-radius:14px;aspect-ratio:16/9;max-width:860px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;background:var(--card);color:var(--mut);text-align:center;padding:20px}
   .videobox b{font-family:Sora;color:var(--txt);font-size:1.2rem}
   .aviso{border-left:3px solid var(--bad)}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -162,7 +162,7 @@
 
 <main>
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em uma frase</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p><strong>Você ganha um time de agentes de IA que trabalha para você mesmo quando você não está olhando.</strong> O <strong>OpenBot</strong> é um programa que roda agentes no seu computador ou num servidor alugado (uma VPS), usando a assinatura que você já paga (ChatGPT, Claude, Gemini) ou modelos grátis, e conversa com você pelo app, pelo celular ou pelo WhatsApp. Este kit, feito a partir da documentação oficial do OpenBot, traz <strong>quatro agentes prontos em português</strong>, a instalação com proteções e backup, e o que mudar na segurança antes de confiar neles.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Seu time no OpenBot: o que você ganha, seu dia com o time, como funciona, como começar, segurança e backup" loading="lazy" style="width:100%;height:auto;display:block"></figure>
 </div></section>
@@ -269,6 +269,59 @@
     <div class="card"><h3>📜 A licença</h3><p>O OpenBot é grátis para uso pessoal. Se o time trabalha para a sua empresa ou para clientes, isso é uso comercial e pede a licença paga dele.</p></div>
   </div>
   <p class="fonte">A lista completa, com a página da documentação de cada item, está no <a href="https://github.com/inematds/seu-time-no-openbot/blob/main/SEGURANCA.md" target="_blank" rel="noopener">checklist de segurança</a> (em português).</p>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e o kit são grátis, e o OpenBot é grátis para uso pessoal. Você usa a assinatura de IA que já tem ou os modelos grátis do OpenCode. Servidor alugado é opcional e pago por mês. Uso comercial pede licença paga. Confira os preços nos sites oficiais. Só há cobrança por uso com chave de API paga.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Os quatro agentes respondem, anotam e resumem gastos, planejam o dia e revisam textos. Cada conversa e cada rotina ligada gasta o limite do seu plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>Montar o pacote do time, conferir o kit, subir o OpenBot e fazer o backup. Nada disso gasta IA.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>Chave de API paga é opcional e pode cobrar por uso. O WhatsApp também é opcional e pede um chip separado.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Colar o pedido do kit na sua IA para entender por onde começar</td><td data-l="Quem faz">🧠 A IA que você já usa</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Instalar o OpenBot no servidor (opcional, para rodar 24 horas)</td><td data-l="Quem faz">⚙️ Docker</td><td data-l="O que gasta">nada de IA; o servidor é pago por mês</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Montar o pacote com os quatro agentes</td><td data-l="Quem faz">⚙️ Programa em Python</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Entrar no OpenBot, conectar a sua IA e importar o time</td><td data-l="Quem faz">🙋 Você</td><td data-l="O que gasta">nada além do plano que já tem; há modelos grátis</td><td data-l="Onde se troca o modelo">na conexão da IA, dentro do OpenBot; o kit não fixa modelo</td></tr>
+<tr><td data-l="Etapa">Conversar com o time: gastos, tarefas e revisão</td><td data-l="Quem faz">🧠 Agentes no OpenBot</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">na IA conectada no OpenBot; o kit não fixa modelo</td></tr>
+<tr><td data-l="Etapa">Ligar as rotinas: plano do dia, resumo e revisão da semana</td><td data-l="Quem faz">🧠 Agentes no OpenBot</td><td data-l="O que gasta">limite do seu plano, a cada execução</td><td data-l="Onde se troca o modelo">na IA conectada no OpenBot; o kit não fixa modelo</td></tr>
+<tr><td data-l="Etapa">Falar com o time pelo WhatsApp (opcional)</td><td data-l="Quem faz">🧠 Agente de WhatsApp do OpenBot</td><td data-l="O que gasta">limite do seu plano, mais o chip separado</td><td data-l="Onde se troca o modelo">no modelo do <code>WhatsApp Orchestrator</code>, ao ligar o número</td></tr>
+<tr><td data-l="Etapa">Fazer o backup do servidor</td><td data-l="Quem faz">⚙️ Script de backup</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+</table></div>
+<p class="cu-n">As rotinas chegam desligadas: ligue uma por vez e veja quanto cada uma gasta do seu plano. Antes, confira se o seu provedor aceita usar a assinatura em programas de terceiros.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você montar no OpenBot um time de quatro agentes de IA em português, com instalação protegida, backup e um checklist do que ajustar antes de confiar neles. Para isso, você recebe tudo o que está na lista abaixo. O kit é gratuito, mas pede o OpenBot e uma IA conectada: cada conversa ou rotina, até o resumo dos gastos da semana, usa o limite do seu plano, e o uso comercial do OpenBot pede licença paga.</p>
+<div class="duas">
+<div class="bloco">
+<h3>O seu time de agentes</h3>
+<ul class="lista sim">
+<li><div><strong>Orquestrador</strong><span>divide o seu pedido, manda cada parte ao agente certo e junta tudo numa resposta só.</span></div></li>
+<li><div><strong>Assessor financeiro</strong><span>anota gastos enviados por texto, áudio ou foto de recibo e resume a semana por categoria.</span></div></li>
+<li><div><strong>Organizador pessoal</strong><span>transforma a lista solta de tarefas em prioridades e num plano do dia com até 3 tarefas principais.</span></div></li>
+<li><div><strong>Revisor de entregas</strong><span>compara o pedido com a entrega, refaz as contas e diz se aprova, pede ajustes ou manda refazer.</span></div></li>
+<li><div><strong>Pacote do time completo</strong><span>junta os 4 agentes, um canal e 3 rotinas desligadas num arquivo para importar no OpenBot. Pede Python.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Checklist de segurança</strong><span>mostra o que ajustar em permissões, conta de IA, WhatsApp, senhas e backup antes de soltar os agentes.</span></div></li>
+<li><div><strong>Passo a passo no servidor</strong><span>ensina a pôr o OpenBot num servidor alugado (VPS), da pasta vazia ao time importado.</span></div></li>
+<li><div><strong>Configuração do Docker</strong><span>roda o OpenBot isolado num container (caixa separada), com limite de memória e versão fixa.</span></div></li>
+<li><div><strong>Opção sem Docker</strong><span>reúne os comandos para instalar e usar o OpenBot direto num servidor Ubuntu.</span></div></li>
+<li><div><strong>Backup e restauração</strong><span>copia os dados do OpenBot no Docker, confere a cópia, guarda as 7 últimas e põe uma de volta se precisar.</span></div></li>
+<li><div><strong>Tema de cores INEMA</strong><span>deixa o aplicativo do OpenBot com fundo escuro e destaques em amarelo.</span></div></li>
+<li><div><strong>Conferência do kit</strong><span>confere se agentes, pacote, tema e instalação seguem o formato do OpenBot e aponta os erros. Pede Python.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">

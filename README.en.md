@@ -64,6 +64,36 @@ marked as tested.
 - OpenBot is free for personal, noncommercial use (PolyForm Noncommercial 1.0.0). **Commercial
   use requires a paid OpenBot license.** See [FONTE.md](FONTE.md) (in Portuguese).
 
+## How much it costs
+
+The guide and the kit are free, and OpenBot is free for personal use. You use the AI subscription you already have or OpenCode's free models. A rented server is optional and paid monthly. Commercial use requires a paid license. Check the prices on the official websites. You are only charged per use if you use a paid API key.
+
+- **🧠 AI:** The four agents answer, log and summarize expenses, plan your day, and review texts. Every conversation and every routine you turn on uses your plan's limit.
+- **⚙️ Software, no AI:** Building the team package, checking the kit, starting OpenBot, and running the backup. None of this uses AI.
+- **🔌 External service:** A paid API key is optional and may charge per use. WhatsApp is also optional and requires a separate SIM card.
+
+## What’s in the kit
+
+This kit helps you set up a team of four AI agents in Portuguese on OpenBot, with a safeguarded installation, backup, and a checklist of what to change before trusting them. Here’s what you get:
+
+**Your team of agents**
+
+- **[Orchestrator (in Portuguese)](skills/orquestrador-do-time/SKILL.md)**: splits your request, sends each part to the right agent, and combines everything into a single answer.
+- **[Financial advisor (in Portuguese)](skills/assessor-financeiro/SKILL.md)**: logs expenses sent by text, audio, or receipt photo and summarizes the week by category.
+- **[Personal organizer (in Portuguese)](skills/organizador-pessoal/SKILL.md)**: turns your loose list of tasks into priorities and a plan for the day with up to 3 main tasks.
+- **[Deliverables reviewer (in Portuguese)](skills/revisor-de-entregas/SKILL.md)**: compares the request with what was delivered, redoes the math, and says whether it approves, asks for adjustments, or sends it back to be redone.
+- **[Full team package](importar/montar_pacote.py)**: bundles the 4 agents, one channel, and 3 routines turned off into a file to import into OpenBot. Requires Python.
+
+**What else is included**
+
+- **[Security checklist (in Portuguese)](SEGURANCA.md)**: shows what to change in permissions, AI account, WhatsApp, passwords, and backup before letting the agents loose.
+- **[Step-by-step guide for the server (in Portuguese)](instalacao/VPS.md)**: teaches you how to put OpenBot on a rented server (a VPS), from an empty folder to the imported team.
+- **[Docker setup](instalacao/compose.yaml)**: runs OpenBot isolated in a container (a separate box), with a memory limit and a pinned version.
+- **[Option without Docker (in Portuguese)](instalacao/servidor-sem-docker.md)**: gathers the commands to install and use OpenBot directly on an Ubuntu server.
+- **[Backup and restore](instalacao/backup.sh)**: copies OpenBot's data in Docker, checks the copy, keeps the last 7, and restores one if you need it.
+- **[INEMA color theme](themes/inema.json)**: gives the OpenBot app a dark background with yellow highlights.
+- **[Kit check](validar.py)**: checks whether the agents, package, theme, and installation follow OpenBot's format and points out the errors. Requires Python.
+
 ---
 
 ## Technical installation
